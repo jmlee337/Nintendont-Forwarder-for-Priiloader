@@ -41,7 +41,7 @@
 /**
  * Alternative BOOT_PATHS:
  *
- * #define BOOT_PATH "NintnedontForMelee"
+ * #define BOOT_PATH "NintendontForMelee"
  * #define BOOT_PATH "Nintendont Slippi"
  */
 #define BOOT_PATH "Nintendont"
